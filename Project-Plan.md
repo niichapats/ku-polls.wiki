@@ -1,7 +1,7 @@
 # KU Polls Project Plan 
 
 Author:  Nichapat Sirinantanakul   
-Revised: 18 Aug 2024
+Revised: 20 Aug 2024
 
 ## Statement of Work
 
