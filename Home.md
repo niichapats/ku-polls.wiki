@@ -1,7 +1,6 @@
 # Project Documentation
 
-[[Vision and Scope]]
-
+[[Vision and Scope]]  
 [[Requirements]]
 
 [[Project Plan]]
