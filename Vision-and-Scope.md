@@ -1,7 +1,7 @@
 # KU Polls Vision and Scope
 
 Author:  Nichapat Sirinantanakul   
-Revised: 17-8-2024
+Revised: 20-8-2024
 
 ## Background
 
