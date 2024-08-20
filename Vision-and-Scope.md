@@ -1,5 +1,8 @@
 # KU Polls Vision and Scope
 
+Author:  Nichapat Sirinantanakul   
+Revised: 17-8-2024
+
 ## Background
 
 KU staff and students often want to conduct polls or surveys
