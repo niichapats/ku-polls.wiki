@@ -1,6 +1,6 @@
 # KU Polls Project Plan 
 
-Author:  Fatalai Jon    
+Author:  Nichapat Sirinantanakul   
 Revised: 18 Aug 2024
 
 ## Statement of Work
