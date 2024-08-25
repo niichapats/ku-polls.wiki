@@ -27,15 +27,11 @@ To implement the initial features of the KU Polls application using Django. This
 - **Polls List Page:**
   - **Given** the user is on the polls list page, **When** the user view it, **Then** the user should see a list of all poll questions with their associated choices.
 
-- **Voting System:**
-  - **Given** the user is on a viewing a poll, **When** the user can select a choice and submit a vote, **Then** the vote should be recorded and included in the poll results.
+- **Voting System:** **Given** the user is on a viewing a poll, **When** the user can select a choice and submit a vote, **Then** the vote should be recorded and included in the poll results.
 
-- **Vote Totals Display:**
-  - **Given** the user on the results page for a poll, **When** the user looks at the results, **Then** the user should see the total number of votes for each choice accurately.
+- **Vote Totals Display:** **Given** the user on the results page for a poll, **When** the user looks at the results, **Then** the user should see the total number of votes for each choice accurately.
 
-- **Poll Visibility Based on Date:**
-  - **Given** a poll has a publication date, **When** the user access the poll page, **Then** the user should only see the poll if the current date is on or after the publication date.
+- **Poll Visibility Based on Date:** **Given** a poll has a publication date, **When** the user access the poll page, **Then** the user should only see the poll if the current date is on or after the publication date.
 
-- **Admin Interface Functionality:**
-  - **Given** someone logged in as an admin, **When** he access the admin interface, **Then** he should be able to add, modify, or delete poll questions and choices.
+- **Admin Interface Functionality:** **Given** someone logged in as an admin, **When** he access the admin interface, **Then** he should be able to add, modify, or delete poll questions and choices.
 
