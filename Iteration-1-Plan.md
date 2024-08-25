@@ -23,9 +23,19 @@ To implement the initial features of the KU Polls application using Django. This
 
 
 ## Acceptance Criteria
-- **Polls List Page:** Displays all available polls and their choices.
-- **Voting System:** Votes are recorded and updated accurately.
-- **Vote Counts:** Total votes for each choice are visible and correct.
-- **Publication Date:** Polls are visible based on their publication date.
-- **Admin Interface:** Admins can add and modify polls and choices.
+
+- **Polls List Page:**
+  - **Given** I am on the polls list page, **When** I view it, **Then** I should see a list of all poll questions with their associated choices.
+
+- **Voting System:**
+  - **Given** I am viewing a poll, **When** I select a choice and submit my vote, **Then** my vote should be recorded and included in the poll results.
+
+- **Vote Totals Display:**
+  - **Given** I am on the results page for a poll, **When** I look at the results, **Then** I should see the total number of votes for each choice accurately.
+
+- **Poll Visibility Based on Date:**
+  - **Given** a poll has a publication date, **When** I access the poll page, **Then** I should only see the poll if the current date is on or after the publication date.
+
+- **Admin Interface Functionality:**
+  - **Given** I am logged in as an admin, **When** I access the admin interface, **Then** I should be able to add, modify, or delete poll questions and choices.
 
