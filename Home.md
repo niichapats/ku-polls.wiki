@@ -1,9 +1,9 @@
 # Project Documentation
 
-[[Vision and Scope]]  
+[[Vision and Scope]] Overview of project goals and boundaries.
 
-[[Requirements]]  
+[[Requirements]] List of required features and specifications.
 
-[[Project Plan]]
+[[Project Plan]] Strategy and timeline for development.
 
-[[Iteration 1 Plan]]
+[[Iteration 1 Plan]] Initial tasks and milestones for the first phase.
