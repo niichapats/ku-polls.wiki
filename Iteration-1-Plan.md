@@ -4,20 +4,15 @@
 To implement the initial features of the KU Polls application using Django. This iteration will focus on displaying polls, allowing users to vote, and viewing results, following the Django Tutorial closely.
 
 ## Milestones
-- **Polls List Page:** 
-  - **Indicator:** A page that displays a list of all poll questions with their associated choices is functional and visually styled.
 
-- **Voting System:**
-  - **Indicator:** Users can select a choice for a poll and submit their vote. The submitted vote is added to the total for that choice, and this is reflected correctly in the results.
+| Milestone                         | Indicator                                                                                   |
+|-----------------------------------|---------------------------------------------------------------------------------------------|
+| **Polls List Page**               | A page displays a list of all poll questions with their associated choices.                |
+| **Voting System**                 | Users can vote for a choice, and the vote is included in the results.                       |
+| **Vote Totals Display**           | Each poll’s results page shows the total number of votes for each choice accurately.        |
+| **Poll Visibility Based on Date** | Polls are visible only on or after their specified publication date.                        |
+| **Admin Interface Functionality** | Admins can add, modify, or delete poll questions and choices via the Django admin interface. |
 
-- **Vote Totals Display:**
-  - **Indicator:** Each poll's results page shows the total number of votes for each choice accurately.
-
-- **Poll Visibility Based on Publication Date:**
-  - **Indicator:** Polls are only visible to users on or after their specified publication date.
-
-- **Admin Interface Functionality:**
-  - **Indicator:** Admin users can successfully add, modify, or delete poll questions and choices via the Django admin interface.
 
 ## Features to Implement
 1. **Display Poll Questions:**
