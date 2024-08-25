@@ -24,8 +24,7 @@ To implement the initial features of the KU Polls application using Django. This
 
 ## Acceptance Criteria
 
-- **Polls List Page:**
-  - **Given** the user is on the polls list page, **When** the user view it, **Then** the user should see a list of all poll questions with their associated choices.
+- **Polls List Page:** **Given** the user is on the polls list page, **When** the user view it, **Then** the user should see a list of all poll questions with their associated choices.
 
 - **Voting System:** **Given** the user is on a viewing a poll, **When** the user can select a choice and submit a vote, **Then** the vote should be recorded and included in the poll results.
 
