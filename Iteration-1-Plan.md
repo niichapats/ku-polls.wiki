@@ -21,8 +21,6 @@ To implement the initial features of the KU Polls application using Django. This
 4. **Poll Visibility:** Ensure polls are visible only from their publication date onward.
 5. **Admin Management:** Use the Django admin interface for managing polls and choices.
 
-### Features Not Implemented in This Iteration
-- Ability to change a previously submitted vote (only new votes allowed).
 
 ## Acceptance Criteria
 - **Polls List Page:** Displays all available polls and their choices.
