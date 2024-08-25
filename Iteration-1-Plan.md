@@ -15,19 +15,13 @@ To implement the initial features of the KU Polls application using Django. This
 
 
 ## Features to Implement
-1. **Display Poll Questions:**
-   - List poll questions with their choices.
-2. **Voting Functionality:**
-   - Allow visitors to vote and update vote counts.
-3. **View Vote Totals:**
-   - Display total votes for each choice in a poll.
-4. **Poll Visibility:**
-   - Ensure polls are visible only from their publication date onward.
-5. **Admin Management:**
-   - Use the Django admin interface for managing polls and choices.
+1. **Display Poll Questions:** List poll questions with their choices.
+2. **Voting Functionality:** Allow visitors to vote and update vote counts.
+3. **View Vote Totals:** Display total votes for each choice in a poll.
+4. **Poll Visibility:** Ensure polls are visible only from their publication date onward.
+5. **Admin Management:** Use the Django admin interface for managing polls and choices.
 
 ### Features Not Implemented in This Iteration
-- User authentication to track who has voted.
 - Ability to change a previously submitted vote (only new votes allowed).
 
 ## Acceptance Criteria
