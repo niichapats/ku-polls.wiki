@@ -5,7 +5,7 @@ To implement the initial features of the KU Polls application using Django. This
 
 ## Milestones
 
-| Milestone                         | Indicator                                                                                   |
+| Milestone                         | Description                                                                                  |
 |-----------------------------------|---------------------------------------------------------------------------------------------|
 | **Polls List Page**               | A page displays a list of all poll questions with their associated choices.                |
 | **Voting System**                 | Users can vote for a choice, and the vote is included in the results.                       |
