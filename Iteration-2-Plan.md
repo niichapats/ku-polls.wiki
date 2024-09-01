@@ -1,8 +1,3 @@
-# Creating a shorter markdown version for Iteration 2 Plan and saving it as a file.
-
-iteration_2_plan = """
-# Iteration 2 Plan
-
 ## Goal
 Enhance KU Polls with new features such as improved model attributes, navigation, encapsulated logic, and configuration management.
 
