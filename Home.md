@@ -11,4 +11,4 @@
 
 - [[Iteration 3 Plan]]
 
-[[Domain Model]] : Domain Model for each Iteration
+[[Domain Model]]: Domain Model for each Iteration
