@@ -6,7 +6,6 @@
 4. No responses or changes to a response should be allowed after a poll's end date.
 5. Poll questions should not be visible before the poll's start date.
 6. Anyone should be able to view the results of a poll question at any time after the starting date, but only authorized users should be allowed to vote.
-7. Voting may be restricted to users with a KU login.
 
 ## Nonfunctional Requirements
 
